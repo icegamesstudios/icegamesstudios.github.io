@@ -1,0 +1,14 @@
+{
+  "nachrichten": [
+    {
+      "id": "willkommen",
+      "datum": "2026-12-22",
+      "titel": "Willkommen!",
+      "text": "Schön, dass du Shelf Busters spielst. Hier ist ein kleines Geschenk zum Start.",
+      "titel_en": "Welcome!",
+      "text_en": "Thanks for playing Shelf Busters. Here is a small gift to get you started.",
+      "geschenk": { "schluessel": 3 },
+      "bis": "2027-01-31"
+    }
+  ]
+}
