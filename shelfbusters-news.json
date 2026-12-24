@@ -1,6 +1,29 @@
 {
   "nachrichten": [
     {
+      "id": "update-2-1",
+      "datum": "2026-12-24",
+      "art": "update",
+      "titel": "Update 2.1 ist da",
+      "text": "Das ist neu:\n\n• Neue Sounds im ganzen Spiel\n• Neue Combo-Töne: mit jeder Stufe steigt die Melodie\n• Im Level läuft jetzt dieselbe Musik wie auf der Karte\n\nDanke fürs Spielen!",
+      "titel_en": "Update 2.1 is here",
+      "text_en": "What's new:\n\n• New sounds throughout the game\n• New combo sounds: the melody climbs with every step\n• Levels now play the same music as the map\n\nThanks for playing!",
+      "titel_fr": "La mise à jour 2.1 est là",
+      "text_fr": "Les nouveautés :\n\n• De nouveaux sons dans tout le jeu\n• Nouveaux sons de combo : la mélodie monte à chaque palier\n• Les niveaux ont maintenant la même musique que la carte\n\nMerci de jouer !",
+      "titel_es": "Ya está aquí la versión 2.1",
+      "text_es": "Novedades:\n\n• Nuevos sonidos en todo el juego\n• Nuevos sonidos de combo: la melodía sube con cada nivel\n• En los niveles suena ahora la misma música que en el mapa\n\n¡Gracias por jugar!",
+      "titel_it": "È arrivata la versione 2.1",
+      "text_it": "Le novità:\n\n• Nuovi suoni in tutto il gioco\n• Nuovi suoni combo: la melodia sale a ogni passo\n• Nei livelli ora c'è la stessa musica della mappa\n\nGrazie per giocare!",
+      "titel_pt": "A versão 2.1 chegou",
+      "text_pt": "Novidades:\n\n• Novos sons em todo o jogo\n• Novos sons de combo: a melodia sobe a cada passo\n• As fases agora têm a mesma música do mapa\n\nObrigado por jogar!",
+      "titel_nl": "Update 2.1 is er",
+      "text_nl": "Dit is nieuw:\n\n• Nieuwe geluiden in het hele spel\n• Nieuwe combogeluiden: de melodie stijgt bij elke stap\n• In de levels hoor je nu dezelfde muziek als op de kaart\n\nBedankt voor het spelen!",
+      "titel_pl": "Aktualizacja 2.1 już jest",
+      "text_pl": "Co nowego:\n\n• Nowe dźwięki w całej grze\n• Nowe dźwięki combo: melodia rośnie z każdym stopniem\n• Na poziomach gra teraz ta sama muzyka co na mapie\n\nDzięki za grę!",
+      "titel_tr": "2.1 güncellemesi geldi",
+      "text_tr": "Yenilikler:\n\n• Oyunun her yerinde yeni sesler\n• Yeni kombo sesleri: melodi her adımda yükseliyor\n• Seviyelerde artık haritadakiyle aynı müzik çalıyor\n\nOynadığın için teşekkürler!"
+    },
+    {
       "id": "willkommen",
       "datum": "2026-12-23",
       "art": "willkommen",
